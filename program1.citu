@@ -1,0 +1,15 @@
+int32 main() shru
+    int32 num;
+
+    likho "Enter a number: ";
+    parho num;
+
+    agar (num % 2 == 0) shru
+        likho "Even";
+    khatam
+    else shru
+        likho "Odd";
+    khatam
+
+    return 0;
+khatam

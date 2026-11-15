@@ -1,0 +1,26 @@
+
+int32 sum(int32 n) shru
+    int32 total;
+    int32 i;
+
+    total medalo 0;
+    i medalo 1;
+
+    jabtak (i <= n) shru
+        total medalo total + i;
+        i medalo i + 1;
+    khatam
+
+    return total;
+khatam
+
+int32 main() shru
+    int32 n;
+
+    likho "Enter a number: ";
+    parho n;
+
+    likho sum(n);
+
+    return 0;
+khatam
